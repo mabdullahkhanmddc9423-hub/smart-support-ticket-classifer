@@ -54,4 +54,3 @@ The model performed flawlessly, achieving **1.0 (100%) Accuracy** on the testing
 ## 12. Individual Contributions
 * **Muhammad Abdullah Khan:** Handled dataset collection, data cleaning (dropping missing values, removing duplicates, standardizing labels, text preprocessing), Exploratory Data Analysis (EDA), and generated category distribution visualizations.
 * **Muhammad Hammad Atif:** Implemented TF-IDF feature extraction, trained the Logistic Regression classification model, generated all model evaluation metrics (accuracy score, classification report, confusion matrix heatmap), and built the working prediction function to test unseen messages.
-* 
